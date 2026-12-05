@@ -997,7 +997,8 @@ class VbucksApp:
         container.pack(fill="both", expand=True)
         top = ttk.Frame(container)
         top.pack(fill="x", pady=(0, 12))
-        ttk.Label(top, text="Подключение Playerok", style="Title.TLabel").pack(side="left")        self.api_status_var = tk.StringVar(value="Не подключено")
+        ttk.Label(top, text="Подключение Playerok", style="Title.TLabel").pack(side="left")
+        self.api_status_var = tk.StringVar(value="Не подключено")
         ttk.Label(top, textvariable=self.api_status_var, style="Sub.TLabel").pack(side="right")
         box = ttk.Frame(container, style="Card.TFrame", padding=16)
         box.pack(fill="x")
@@ -1996,7 +1997,8 @@ class VbucksApp:
             self.pending_tree.delete(iid)
         for deal_id, payload in self.config.data.get("pending_deals", {}).items():
             self.pending_tree.insert("", "end", iid=str(deal_id), values=(
-                payload.get("product_name", ""), payload.get("playerok_username", ""),                payload.get("fortnite_nickname", "") or "—", payload.get("reason", "Нужно сопоставление"), deal_id,
+                payload.get("product_name", ""), payload.get("playerok_username", ""),
+                payload.get("fortnite_nickname", "") or "—", payload.get("reason", "Нужно сопоставление"), deal_id,
             ))
 
     def add_order(self) -> None:
