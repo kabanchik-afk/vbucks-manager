@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+VbucksManager.exe
+build_log.txt
+
+# Local workbooks (only the empty repository template is tracked)
+*.xlsx
+!assets/uchet_vbucks_template.xlsx
+
+# Local application data and secrets
+settings.json
+playerok_token.dpapi
+*.bak
+*.tmp
+*.log
+
+# Local editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
